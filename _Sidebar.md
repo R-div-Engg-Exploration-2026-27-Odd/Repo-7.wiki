@@ -2,6 +2,4 @@
 
    *[[TEAM INTRODUCTION]]
 
-   *[[ED WORKSHEET]]
-
    *[[PERTINENT INFORMATION]]
