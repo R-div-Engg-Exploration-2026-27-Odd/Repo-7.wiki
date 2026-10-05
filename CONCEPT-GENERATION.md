@@ -14,6 +14,9 @@ FUNCTION TREE
 
 
 
+MORPHOLOGICAL CHART
+<img width="1262" height="697" alt="image" src="https://github.com/user-attachments/assets/7142eb4c-609e-450b-ae8e-c7d480bb017b" />
+
 
 
 
