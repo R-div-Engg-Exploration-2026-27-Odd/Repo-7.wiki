@@ -31,7 +31,8 @@ DESIGN 04
 <img width="1200" height="1600" alt="WhatsApp Image 2026-10-05 at 4 24 55 PM (2)" src="https://github.com/user-attachments/assets/ec1961ff-1c94-4230-bc10-6636a9e430b0" />
 
 DESIGN 05 
-<img width="900" height="1600" alt="WhatsApp Image 2026-10-05 at 7 54 16 PM" src="https://github.com/user-attachments/assets/0db41e10-1bd8-4306-90a1-713133eca967" />
+<img width="900" height="1269" alt="WhatsApp Image 2026-10-05 at 9 45 30 PM" src="https://github.com/user-attachments/assets/eb6a5c90-6d61-4902-9003-4aef5a552504" />
+
 
 
 
