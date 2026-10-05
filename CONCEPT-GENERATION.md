@@ -9,3 +9,8 @@ Should display date and day  |    After 12 hours it should ring a bell
                              |    Release stored energy gradually
                              :
                              |    Rotate hour hand
+
+FUNCTION TREE
+
+
+
