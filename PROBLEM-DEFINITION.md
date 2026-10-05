@@ -4,8 +4,8 @@ Design a semi automatic mechanical clock, which is able to show accurate time. T
 
 VERSION 1.2
 
-The machine should me easily portable and user friendly.The machine must not exceed volume of 1.5*1.5*1.5 ft, less than 3 kg and should not exceed Rs.5000 and is accurate within 2 min/day.
+Design a semi automatic mechanical clock, which is able to show accurate time. The machine should me easily portable and user friendly.The machine should me easily portable and user friendly.The machine must not exceed volume of 1.5*1.5*1.5 ft, less than 3 kg and should not exceed Rs.5000 and is accurate within 2 min/day.
 
 VERSION 1.3
 
-To design a semi-automatic mechanical clock mechatronic with the objective of providing accurate, user-friendly, safe, and attractive time display; subject to constraints of ±2 min/day accuracy, 24-hour operation, 1.5 × 1.5 × 1.5 ft size, less than 3 kg weight, ₹5,000 cost, low noise, and 10–45°C operation; and performing functions of regulating time, transmitting power through gears, displaying time using mechanical hands, and allowing manual time adjustment.
+ Design a semi-automatic mechanical clock with  providing accurate, user-friendly, safe, and attractive time display; subject  ±2 min/day accuracy, 24-hour operation, 1.5 × 1.5 × 1.5 ft size, less than 3 kg weight, ₹5,000 cost, low noise, and 10–45°C operation; and  regulating time, transmitting power through gears, displaying time using mechanical hands, and allowing manual time adjustment.
