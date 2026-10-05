@@ -8,3 +8,5 @@ SELECTED DESIGN -
 FUNCTION CLUSTERING -
 <img width="856" height="472" alt="image" src="https://github.com/user-attachments/assets/5fa6d745-6336-4588-9e0b-96ed6f7c574a" />
 
+INTERACTION BETWEEN  SUB SYSTEM 
+<img width="1343" height="661" alt="Team 07 xlsx - Google Sheets - Google Chrome 05-10-2026 22_48_28" src="https://github.com/user-attachments/assets/34155fc1-81dc-44e1-9689-d54af9e8f2bd" />
