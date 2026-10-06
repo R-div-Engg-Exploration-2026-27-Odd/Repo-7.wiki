@@ -10,4 +10,4 @@ Design a semi automatic mechanical clock, which is able to show accurate time. T
 
 VERSION 1.3
 
- Design a semi-automatic mechanical clock with  providing accurate, user-friendly, safe, and attractive time display; subject  ±2 min/day accuracy, 24-hour operation, 1.5 × 1.5 × 1.5 ft size, less than 3 kg weight, ₹5,000 cost, low noise, and 10–45°C operation; and  regulating time, transmitting power through gears, displaying time using mechanical hands, and allowing manual time adjustment.
+ Design a semi-automatic mechanical clock with  providing accurate, user-friendly, safe, and attractive time display; subject  ±2 min/day accuracy, 24-hour operation, 1.5 × 1.5 × 1.5 ft size, less than 3 kg weight, ₹5,000 cost, low noise, and 10–45°C operation; and  regulating time, transmitting power through external source, displaying time using mechanical hands, and allowing manual time adjustment.
