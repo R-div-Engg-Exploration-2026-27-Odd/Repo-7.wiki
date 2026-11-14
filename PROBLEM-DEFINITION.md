@@ -1,3 +1,6 @@
+
+<img width="1600" height="601" alt="WhatsApp Image 2026-11-14 at 19 35 11" src="https://github.com/user-attachments/assets/68eaae31-926b-4fe0-a57d-7868b7c96dbf" />
+
 NEED STATEMENT: MECHATRONICS  MECHANICAL  CLOCK
 
 VERSION 1.1
